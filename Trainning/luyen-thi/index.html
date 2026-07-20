@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luyện Thi - Toán Lớp 1</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a class="navbar-brand" href="index.html">
+      <span class="logo-icon">🧮</span>
+      <span class="brand-name">Luyện Thi</span>
+    </a>
+    <div class="navbar-nav">
+      <a class="nav-link active" href="index.html">🏠 Trang Chủ</a>
+      <a class="nav-link" href="history.html">📋 Lịch Sử</a>
+    </div>
+  </nav>
+
+  <!-- MAIN -->
+  <div class="container page-enter">
+
+    <!-- HERO -->
+    <div class="hero">
+      <span class="hero-icon">🌟</span>
+      <h1>Luyện Thi Toán Lớp 1</h1>
+      <p>Luyện tập mỗi ngày — Giỏi toán mỗi ngày! 💪</p>
+    </div>
+
+    <!-- CHỌN SỐ CÂU -->
+    <div class="card page-enter">
+      <div class="card-title">📝 Chọn số câu luyện tập</div>
+
+      <div class="mode-grid">
+        <div class="mode-card" data-count="20">
+          <span class="mode-icon">⚡</span>
+          <span class="mode-number">20</span>
+          <div class="mode-label">Câu hỏi</div>
+          <div class="mode-label" style="font-weight:400; font-size:12px; margin-top:4px;">~15 phút</div>
+        </div>
+        <div class="mode-card" data-count="50">
+          <span class="mode-icon">🔥</span>
+          <span class="mode-number">50</span>
+          <div class="mode-label">Câu hỏi</div>
+          <div class="mode-label" style="font-weight:400; font-size:12px; margin-top:4px;">~38 phút</div>
+        </div>
+        <div class="mode-card" data-count="100">
+          <span class="mode-icon">🏆</span>
+          <span class="mode-number">100</span>
+          <div class="mode-label">Câu hỏi</div>
+          <div class="mode-label" style="font-weight:400; font-size:12px; margin-top:4px;">~75 phút</div>
+        </div>
+      </div>
+
+      <div style="text-align:center;">
+        <button class="btn btn-primary btn-lg" id="startBtn">
+          ▶ Bắt Đầu Luyện Tập
+        </button>
+      </div>
+    </div>
+
+    <!-- THÔNG TIN -->
+    <div class="card">
+      <div class="card-title">ℹ️ Hướng dẫn</div>
+      <ul style="list-style:none; display:flex; flex-direction:column; gap:10px; color:#636e72; font-size:15px;">
+        <li>✅ <strong>Chọn số câu</strong> phù hợp rồi nhấn Bắt Đầu</li>
+        <li>⏱ <strong>Mỗi câu</strong> có giới hạn thời gian 45 giây</li>
+        <li>🎯 <strong>Chọn đáp án</strong> đúng trong 4 lựa chọn</li>
+        <li>📊 <strong>Xem kết quả</strong> và đánh giá chi tiết sau khi kết thúc</li>
+        <li>📋 <strong>Lịch sử</strong> lưu lại mọi lần luyện tập của bạn</li>
+      </ul>
+    </div>
+
+    <!-- THỐNG KÊ NGÂN HÀNG ĐỀ -->
+    <div class="card">
+      <div class="card-title">📚 Nội dung luyện tập</div>
+      <div style="display:flex; flex-wrap:wrap; gap:10px;">
+        <span class="tag" style="font-size:14px; padding:6px 14px;">➕ Phép Cộng</span>
+        <span class="tag" style="font-size:14px; padding:6px 14px;">➖ Phép Trừ</span>
+        <span class="tag" style="font-size:14px; padding:6px 14px;">🔢 So Sánh Số</span>
+        <span class="tag" style="font-size:14px; padding:6px 14px;">📐 Hình Học</span>
+        <span class="tag" style="font-size:14px; padding:6px 14px;">📖 Toán Văn</span>
+        <span class="tag" style="font-size:14px; padding:6px 14px;">⏰ Đo Lường</span>
+        <span class="tag" style="font-size:14px; padding:6px 14px;">🔢 Dãy Số</span>
+      </div>
+      <p style="margin-top:14px; color:#636e72; font-size:14px;">
+        Ngân hàng <strong>110 câu hỏi</strong> đa dạng, được xáo trộn ngẫu nhiên mỗi lần thi.
+      </p>
+    </div>
+
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

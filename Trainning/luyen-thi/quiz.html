@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luyện Thi - Đang Thi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a class="navbar-brand" href="index.html">
+      <span class="logo-icon">🧮</span>
+      <span class="brand-name">Luyện Thi</span>
+    </a>
+    <div class="navbar-nav">
+      <button class="nav-link" id="quitBtn" style="cursor:pointer; background:none; border:none; font-size:14px;">
+        ✖ Thoát
+      </button>
+    </div>
+  </nav>
+
+  <div class="container page-enter">
+
+    <!-- QUIZ HEADER -->
+    <div class="quiz-header">
+      <div class="quiz-progress-info">
+        📝 <span id="questionCounter">Câu 1 / 20</span>
+      </div>
+      <div class="quiz-timer" id="timerWrap">
+        ⏱ <span id="timer">--:--</span>
+      </div>
+    </div>
+
+    <!-- PROGRESS BAR -->
+    <div class="progress-bar-wrap">
+      <div class="progress-bar" id="progressBar" style="width:0%"></div>
+    </div>
+
+    <!-- QUESTION CARD -->
+    <div class="question-card page-enter">
+      <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:10px;">
+        <div class="question-number" id="questionNumber">Câu hỏi 1</div>
+        <span class="tag" id="questionCategory">Cộng</span>
+      </div>
+
+      <div class="question-text" id="questionText">
+        Đang tải câu hỏi...
+      </div>
+
+      <div class="options-grid" id="optionsContainer">
+        <!-- Options rendered by JS -->
+      </div>
+
+      <!-- FEEDBACK -->
+      <div class="feedback" id="feedback"></div>
+    </div>
+
+    <!-- ACTIONS -->
+    <div class="quiz-actions">
+      <button class="btn btn-primary" id="nextBtn" style="display:none;">
+        Câu tiếp theo →
+      </button>
+    </div>
+
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luyện Thi - Lịch Sử</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a class="navbar-brand" href="index.html">
+      <span class="logo-icon">🧮</span>
+      <span class="brand-name">Luyện Thi</span>
+    </a>
+    <div class="navbar-nav">
+      <a class="nav-link" href="index.html">🏠 Trang Chủ</a>
+      <a class="nav-link active" href="history.html">📋 Lịch Sử</a>
+    </div>
+  </nav>
+
+  <div class="container page-enter">
+
+    <!-- HEADER -->
+    <div class="hero" style="padding:30px 20px 10px;">
+      <span class="hero-icon" style="font-size:50px; animation:none;">📋</span>
+      <h1 style="font-size:30px;">Lịch Sử Luyện Tập</h1>
+      <p>Xem lại toàn bộ quá trình học tập của bạn</p>
+    </div>
+
+    <!-- TOOLBAR -->
+    <div style="display:flex; justify-content:flex-end; margin-bottom:16px;">
+      <button class="clear-btn" id="clearBtn" style="display:none;">
+        🗑 Xóa tất cả lịch sử
+      </button>
+    </div>
+
+    <!-- HISTORY LIST -->
+    <div id="historyContainer" class="history-list">
+      <!-- Rendered by JS -->
+    </div>
+
+  </div>
+
+  <!-- MODAL CHI TIẾT -->
+  <div class="history-detail-modal" id="historyModal">
+    <div class="modal-box page-enter">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div id="modalBody">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
